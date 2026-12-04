@@ -17,7 +17,10 @@
      "ai": ["Claude Code (MCP · 서브에이전트)", "BigQuery", "Gemini"], "url": "https://my-marketing-sql-app-utgf.vercel.app/", "img": "img/w4.png"},
     {"week": 5, "title": "Eco 점수 산출 — 내 주제로", "line": "운행데이터를 통해 운전행태를 점수로 정량화한다",
      "judgment": "테이블을 조인해서 각 차량의 일별로 점수를 산정함",
-     "ai": ["Claude Code (MCP)"], "url": "https://my-metrics-amber.vercel.app/", "img": "img/w5.png"}
+     "ai": ["Claude Code (MCP)"], "url": "https://my-metrics-amber.vercel.app/", "img": "img/w5.png"},
+    {"week": 6, "title": "PPT 양식 명세서 추출기", "line": "회사 PPT 양식(.pptx)을 올리면 슬라이드 크기, 테마 색·글꼴, 레이아웃 자리표시자를 뽑아 LLM 이 읽는 마크다운 명세서로 내려받게 해 줍니다. https://ppt-spec-ashy.vercel.app/",
+     "judgment": "표와 차트 서식은 명세서에 값이 없어서, 해석하지 않는다고 적는 데서 끝내지 않고 장표를 만들 때 쓸 색·글자 크기를 직접 정하게 두었다",
+     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-ashy.vercel.app/", "img": "img/w6.png"}
   ],
   "proposal": null
 }
