@@ -20,7 +20,16 @@
      "ai": ["Claude Code (MCP)"], "url": "https://my-metrics-amber.vercel.app/", "img": "img/w5.png"},
     {"week": 6, "title": "PPT 양식 명세서 추출기", "line": "회사 PPT 양식(.pptx)을 올리면 슬라이드 크기, 테마 색·글꼴, 레이아웃 자리표시자를 뽑아 LLM 이 읽는 마크다운 명세서로 내려받게 해 줍니다. https://ppt-spec-ashy.vercel.app/",
      "judgment": "표와 차트 서식은 명세서에 값이 없어서, 해석하지 않는다고 적는 데서 끝내지 않고 장표를 만들 때 쓸 색·글자 크기를 직접 정하게 두었다",
-     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-ashy.vercel.app/", "img": "img/w6.png"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-ashy.vercel.app/", "img": "img/w6.png"},
+    {"week": 7, "title": "주간 재고 점검", "line": "매주 받는 재고 · 수불 · 발주 파일 세 개로 발주 추천과 품절 · 유통기한 경고를 냅니다",
+     "judgment": "품목 시트에 기준이 없는 품목은 비슷한 품목으로 추측해 채우지 않고, 계산에서 빼서 «기준 없음»으로 따로 알린다",
+     "ai": ["Claude Code (스킬)", "Streamlit"], "url": "", "img": "img/w7.png"},
+    {"week": 8, "title": "주간 마케팅 보고 대시보드", "line": "이번 주 지표가 정말 변했는지 판정하고, 12월 매출 전망과 대응안까지 마케팅팀장에게 보고합니다",
+     "judgment": "숫자 대조를 통과한 주만 보고를 보낸다. 어긋나면 팀장에게는 보내지 않고 만드는 사람에게만 알린다",
+     "ai": ["Claude Code (서브에이전트)"], "url": "https://my-analytics-beta.vercel.app/", "img": "img/w8.png"},
+    {"week": 9, "title": "여행 경비 정산", "line": "해외여행 영수증과 앱 화면을 정리해 총지출을 내고, 미리 환전한 것과 카드 결제 중 어느 쪽이 유리했는지 비교합니다",
+     "judgment": "포인트와 할인도 내가 가진 것에서 나간 돈이라, 간편결제는 할인 전 주문금액으로 정산한다",
+     "ai": ["Claude Code (스킬 · 훅)"], "url": "", "img": "img/w9.png"}
   ],
   "proposal": null
 }
